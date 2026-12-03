@@ -26,7 +26,7 @@ Technologies I've worked with across web development and application projects:
 My current learning path focuses on Linux administration, containerization, orchestration, CI/CD, cloud infrastructure, and Infrastructure as Code.
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,githubactions,terraform,ansible,azure,prometheus,grafana,loki" alt="Currently learning: Linux, Docker, Kubernetes, GitHub Actions, Terraform, Ansible, and Azure" />
+  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,githubactions,terraform,ansible,azure,prometheus,grafana,elasticsearch" alt="Currently learning: Linux, Docker, Kubernetes, GitHub Actions, Terraform, Ansible, and Azure" />
 </p>
 
 **Also exploring:** GitOps and observability tools for end-to-end delivery workflows.
